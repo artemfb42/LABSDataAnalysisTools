@@ -1,0 +1,16 @@
+# Тека збірки
+build/
+
+# Зібраний бінарний файл (на випадок компіляції в корені)
+Lab6
+
+# Специфічні файли CMake
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+
+# Налаштування редакторів
+.vscode/
+.idea/
+*.swp
