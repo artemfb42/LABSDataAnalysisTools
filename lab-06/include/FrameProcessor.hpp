@@ -1,0 +1,13 @@
+
+#pragma once
+#include <opencv2/opencv.hpp>
+#include "KeyProcessor.hpp"
+
+class FrameProcessor {
+public:
+    int brightnessOffset = 50;
+    cv::Point lastMouseClick = {-1, -1};
+
+    void process(cv::Mat& frame, ProcessMode mode);
+    void setMouseClick(int x, int y);
+};
